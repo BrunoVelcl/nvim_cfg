@@ -21,6 +21,7 @@ return {
         "emmet_language_server",
 	"cssls",
 	"ts_ls",
+	"lemminx",
       })
     end,
   },

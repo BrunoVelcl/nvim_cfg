@@ -1,0 +1,11 @@
+{
+    "name": "snipps",
+    "contributes": {
+	"snippets":[
+	    {
+		"language": "xsd",
+		"path": "./xsd.json"
+	    }
+	]
+    }
+}
