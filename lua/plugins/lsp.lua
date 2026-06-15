@@ -22,6 +22,7 @@ return {
 	"cssls",
 	"ts_ls",
 	"lemminx",
+	"sqls",
       })
     end,
   },

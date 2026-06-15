@@ -5,6 +5,10 @@
 	    {
 		"language": "xsd",
 		"path": "./xsd.json"
+	    },
+	    {
+		"language": "xml",
+		"path": "./xml.json"	    
 	    }
 	]
     }
