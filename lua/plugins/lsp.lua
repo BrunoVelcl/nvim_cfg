@@ -23,6 +23,7 @@ return {
 	"ts_ls",
 	"lemminx",
 	"sqls",
+	"zls",
       })
     end,
   },
